@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "BOM Change Request",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "BOM Change Request"
+  },
+  "ui5AppDetails": {
+    "appId": "zbomlevel1.zbomlevel1"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_C3CEE267FFCE1075970B3EA47AD7C8C869F7121E_TM",
+    "semanticObject": "zbom_approval",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_C3CEE267FFCE1075970B3EA47AD7C8C869F7121E_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "BOM Change Request",
+        "subtitle": "ZCS02_01"
+      }
+    }
+  ]
+}

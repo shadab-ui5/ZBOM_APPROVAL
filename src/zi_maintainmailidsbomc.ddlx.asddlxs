@@ -1,0 +1,53 @@
+@Metadata.layer: #CUSTOMER
+@UI: {
+  headerInfo: {
+    typeName: 'MaintainMailIdsBomC', 
+    typeNamePlural: 'MaintainMailIdsBomCs', 
+    title: {
+      type: #STANDARD, 
+      label: 'Maintain Mail IDs(Bom Change Request)', 
+      value: 'Tcode'
+    }
+  }
+}
+annotate view ZI_MaintainMailIdsBomC with
+{
+  @UI.identification: [ {
+    position: 1 
+  } ]
+  @UI.lineItem: [ {
+    position: 1 
+  } ]
+  @UI.facet: [ {
+    id: 'ZI_MaintainMailIdsBomC', 
+    purpose: #STANDARD, 
+    type: #IDENTIFICATION_REFERENCE, 
+    label: 'Maintain Mail IDs(Bom Change Request)', 
+    position: 1 
+  } ]
+  Tcode;
+  
+  @UI.identification: [ {
+    position: 2 
+  } ]
+  @UI.lineItem: [ {
+    position: 2 
+  } ]
+  Plant;
+  
+  @UI.identification: [ {
+    position: 3 
+  } ]
+  @UI.lineItem: [ {
+    position: 3 
+  } ]
+  Mailid;
+  
+  @UI.identification: [ {
+    position: 4 
+  } ]
+  @UI.lineItem: [ {
+    position: 4 
+  } ]
+  UserId;
+}

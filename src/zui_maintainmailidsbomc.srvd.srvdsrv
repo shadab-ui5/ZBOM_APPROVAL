@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'ZI_MaintainMailIdsBomC_S'
+define service ZUI_MAINTAINMAILIDSBOMC {
+  expose ZI_MAINTAINMAILIDSBOMC_S as MaintainMailIdsBAll;
+  expose ZI_MAINTAINMAILIDSBOMC as MaintainMailIdsBomC;
+}

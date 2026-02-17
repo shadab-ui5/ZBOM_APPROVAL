@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "BOM Change Approval2",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "BOM Change Approval2"
+  },
+  "ui5AppDetails": {
+    "appId": "zcs0203"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_E257CE2737947E66F53DCB69F06C20CE6EA4FAAE_TM",
+    "semanticObject": "zcs02_03",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_E257CE2737947E66F53DCB69F06C20CE6EA4FAAE_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "BOM Change Approval2",
+        "subtitle": "ZCS02_03"
+      }
+    }
+  ]
+}

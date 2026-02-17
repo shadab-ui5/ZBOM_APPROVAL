@@ -1,0 +1,6 @@
+@EndUserText.label: 'DEFINATION  FOR BOM APPROVAL'
+define service ZBOM_APPROVAL_DEFI {
+  expose ZBOM_CDS_APPROVAL;
+  expose ZPRODUCT__F4;
+  expose ZPLANTF4;
+}

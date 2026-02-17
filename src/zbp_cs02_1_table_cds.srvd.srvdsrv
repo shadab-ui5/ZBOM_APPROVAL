@@ -1,0 +1,8 @@
+@EndUserText.label: 'SERVICE DEFINATION FOR zbp_cs02_1_table_cds'
+define service Zbp_cs02_1_table_cds {
+  expose zcs02_1_table_cds;
+  expose zcs02_1_table_1STAPPROVE;
+  expose ZPRODUCT__F4;
+  expose ZPLANTF4;
+  expose zcs02_2ND_APROVE_CDS;
+}

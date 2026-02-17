@@ -1,0 +1,88 @@
+managed with additional save implementation in class ZBP_I_MAINTAINMAILIDSBOMC_S unique;
+strict;
+with draft;
+define behavior for ZI_MaintainMailIdsBomC_S alias MaintainMailIdsBAll
+draft table zpp_cs02_ma_d_s
+with unmanaged save
+lock master total etag LastChangedAtMax
+authorization master ( global )
+
+{
+  field ( readonly )
+  SingletonID;
+
+  field ( features : instance )
+  TransportRequestID;
+
+  field ( notrigger )
+  SingletonID,
+  LastChangedAtMax;
+
+
+  update ;
+  internal create;
+  internal delete;
+
+  draft action ( features : instance ) Edit with additional implementation;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+  action ( features : instance ) SelectCustomizingTransptReq parameter D_SelectCustomizingTransptReqP result [1] $self;
+
+  association _MaintainMailIdsBomC { create ( features : instance ); with draft; }
+
+  validation ValidateTransportRequest on save ##NOT_ASSIGNED_TO_DETACT { create; update; }
+
+  side effects
+  {
+    action SelectCustomizingTransptReq affects $self;
+  }
+}
+
+define behavior for ZI_MaintainMailIdsBomC alias MaintainMailIdsBomC ##UNMAPPED_FIELD
+persistent table zpp_cs02_mail_id
+draft table zpp_cs02_mail_d
+lock dependent by _MaintainMailIdsBAll
+authorization dependent by _MaintainMailIdsBAll
+
+{
+  field ( mandatory : create )
+  Tcode,
+  Plant,
+//  Mailid,
+  Server,
+  UserId;
+
+  field ( readonly )
+  SingletonID;
+
+  field ( readonly : update )
+  Tcode,
+  Plant,
+  Mailid,
+  UserId,
+  Server,
+  cc;
+
+  field ( notrigger )
+  SingletonID;
+
+
+  update ( features : global );
+  delete ( features : global );
+
+  mapping for zpp_cs02_mail_id
+    {
+      Tcode   = TCODE;
+      Plant   = PLANT;
+      Mailid  = MAILID;
+      UserId  = USER_ID;
+      Server  = server;
+      cc      = cc;
+    }
+
+  association _MaintainMailIdsBAll { with draft; }
+
+  validation ValidateTransportRequest on save ##NOT_ASSIGNED_TO_DETACT { create; update; delete; }
+}

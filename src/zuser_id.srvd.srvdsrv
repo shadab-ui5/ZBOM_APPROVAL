@@ -1,0 +1,4 @@
+@EndUserText.label: 'SERVICE DEFINATION FOR BOM USER ID'
+define service ZUSER_ID {
+  expose ZUSER_ID_CDS as ZUSER_ID_CDS;
+}

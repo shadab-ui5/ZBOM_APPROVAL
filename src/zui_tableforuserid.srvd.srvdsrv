@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'ZI_TableForUserId_S'
+define service ZUI_TABLEFORUSERID {
+  expose ZI_TABLEFORUSERID_S as TableForUserIdAll;
+  expose ZI_TABLEFORUSERID as TableForUserId;
+}

@@ -1,0 +1,59 @@
+managed implementation in class zbp_cs02_1_table_cds unique;
+strict ( 2 );
+
+define behavior for zcs02_1_table_cds //alias <alias_name>
+persistent table zcs02_1_table
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+
+
+  create;
+  update;
+  delete;
+  //  field ( readonly ) Sno;
+  mapping for zcs02_1_table
+    {
+      Sno                   = sno;
+      Bomno                 = bomno;
+      Material              = material;
+      Plant                 = plant;
+      BomUsage              = bom_usage;
+      AlternativeBom        = alternative_bom;
+      ValidFromDate         = valid_from_date;
+      ValidToDate           = valid_to_date;
+      Item                  = item;
+      ItemCategory          = item_category;
+      Component             = component;
+      ComponentDesc         = component_desc;
+      Quantity              = quantity;
+      ComponentQTY1         = oldquantity;
+      Ict                   = ict;
+      Uom                   = uom;
+      StorageLocation       = storage_location;
+      BaseQuantity          = base_quantity;
+      Remark                = remark;
+      ChangeById            = change_by_id;
+      ChangeOnDate          = change_on_date;
+      RequisitionersRemarks = requisitioners_remarks;
+      Approved1By           = approved_1_by;
+      Approved1On           = approved_1_on;
+      Approval1Remarks      = approval_1_remarks;
+      Approval1Status       = approval_1_status;
+      FinalApprovedBy       = final_approved_by;
+      FinalApprovalOn       = final_approval_on;
+      FinalApprovalComment  = final_approval_comment;
+      FinalApprovalStatus   = final_approval_status;
+      Approve               = approve;
+      Reject                = reject;
+    }
+
+
+
+
+
+
+
+
+}

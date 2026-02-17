@@ -1,0 +1,55 @@
+@Metadata.layer: #CUSTOMER
+@UI: {
+  headerInfo: {
+    typeName: 'TableForUserId', 
+    typeNamePlural: 'TableForUserIds', 
+    title: {
+      type: #STANDARD, 
+      label: 'TABLE FOR USER ID', 
+      value: 'UserId'
+    }
+  }
+}
+annotate view ZI_TableForUserId with
+{
+  @UI.identification: [ {
+    position: 1 
+  } ]
+  @UI.lineItem: [ {
+    position: 1 
+  } ]
+  @UI.facet: [ {
+    id: 'ZI_TableForUserId', 
+    purpose: #STANDARD, 
+    type: #IDENTIFICATION_REFERENCE, 
+    label: 'TABLE FOR USER ID', 
+    position: 1 
+  } ]
+  UserId;
+  
+  @UI.identification: [ {
+    position: 2 
+  } ]
+  @UI.lineItem: [ {
+    position: 2 
+  } ]
+  Plant;
+  
+  @UI.identification: [ {
+    position: 3 
+  } ]
+  @UI.lineItem: [ {
+    position: 3 
+  } ]
+  Tcode;
+  
+  @UI.identification: [ {
+    position: 4 , 
+    label: 'Indicatorfor'
+  } ]
+  @UI.lineItem: [ {
+    position: 4 , 
+    label: 'Indicatorfor'
+  } ]
+  Indicatorfor;
+}

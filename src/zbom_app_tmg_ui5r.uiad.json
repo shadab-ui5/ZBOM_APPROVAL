@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "BOM Approval TMG",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "BOM Approval TMG"
+  },
+  "ui5AppDetails": {
+    "appId": "zbomapprovaltmg"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_2DC2C2370CEFFD72497BB76241BEB507F29F92B7_TM",
+    "semanticObject": "zbom_approval_tmg",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_2DC2C2370CEFFD72497BB76241BEB507F29F92B7_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "BOM Approval TMG",
+        "subtitle": "BOM"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+managed implementation in class zbp_user_id_cds unique;
+strict ( 2 );
+
+define behavior for ZUSER_ID_CDS //alias <alias_name>
+persistent table zuser_id
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create;
+  update;
+  delete;
+  field ( readonly ) UserId;
+
+ mapping for zuser_id
+ {
+
+  UserId    =  user_id;
+  Plant     =  plant ;
+  Tcode      =  tcode ;
+  Indicatorfor  =  indicatorfor ;
+
+}
+}
